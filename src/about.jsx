@@ -2,7 +2,7 @@ function About() {
     return (
         <div id="about" className="bg-bg w-full py-36 px-10 ">
             <p className="text-orange-500 text-2xl font-bold">A LITTLE ABOUT ME</p>
-            <h1 className="text-white text-5xl mt-3">Curious mind. Builder's mindset.</h1>
+            <h1 className="text-white text-4xl mt-3">Curious mind. Builder's mindset.</h1>
             <p className="text-white mt-3 text-2xl">I'm focused on strengthening my fundamentals and growing into a confident software developer.</p>
 
             <div className="w-full  flex flex-col md:grid md:grid-cols-[0.4fr_0.6fr] gap-10 mt-10">
