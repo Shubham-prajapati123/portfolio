@@ -4,6 +4,7 @@ import Home from './home.jsx'
 import About from './about.jsx'
 import Skill from './skiils.jsx'
 import Project from './project.jsx'
+import Education from './education.jsx'
 
 function App() {
 
@@ -14,6 +15,7 @@ function App() {
      <About />
      <Skill />
      <Project />
+     <Education />
     </>
   )
 }
