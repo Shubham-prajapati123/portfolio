@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+body,html{
+  background: black;
+  overflow-x:clip;
+  scroll-behavior: smooth;
+}
+@theme {
+  --color-bg:#0f0f0f;
+  --color-card:#1a1a1a;
+}
+
