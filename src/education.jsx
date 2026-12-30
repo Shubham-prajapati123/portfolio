@@ -1,6 +1,6 @@
 function Education(){
     return(
-        <div id="education" className="bg-bg py-36 px-10">
+        <div id="education" className="bg-bg py-36 px-5">
             <h2 className="text-orange-500 text-2xl font-bold ">MY JOURNEY</h2>
             <h1 className="text-white text-4xl mt-3">Education</h1>
             <div className="bg-card mt-5 py-5 px-5 rounded-2xl">

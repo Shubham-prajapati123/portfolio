@@ -1,6 +1,6 @@
 function Project() {
     return (
-        <div id="project" className="bg-bg py-36 px-10">
+        <div id="project" className="bg-bg py-36 px-5">
             <h2 className="text-orange-500 text-2xl font-bold">SELECTED WORK</h2>
             <h1 className="text-white text-4xl mt-3">Projects</h1>
             

@@ -16,7 +16,7 @@ function Nav() {
                         <li className="hover:text-orange-500 w-full h-10 flex items-center justify-center"> <a href="#project" className="cursor-pointer">PROJECT</a></li>
                         <li className="hover:text-orange-500 w-full h-10 flex items-center justify-center"> <a href="#education" className=" cursor-pointer">EDUCATION</a></li>
                     </ul>
-                     <button className="cursor-pointer bg-orange-500 px-2 py-2 rounded-1xl">CONTACT</button>
+                     <a href="#contact" className="cursor-pointer bg-orange-500 px-2 py-2 rounded-1xl">CONTACT</a>
                 </div>
             </nav>
 
@@ -34,7 +34,7 @@ function Nav() {
                         <li className="hover:bg-orange-500 w-full h-10 flex items-center justify-center"> <a onClick={()=> setOpen("translate-x-full invisible")} href="#skill" className=" cursor-pointer">SKILLS</a></li>
                         <li className="hover:bg-orange-500 w-full h-10 flex items-center justify-center"> <a onClick={()=> setOpen("translate-x-full invisible")} href="#project" className="cursor-pointer">PROJECT</a></li>
                         <li className="hover:bg-orange-500 w-full h-10 flex items-center justify-center"> <a onClick={()=> setOpen("translate-x-full invisible")} href="#education" className=" cursor-pointer">EDUCATION</a></li>
-                        <li className="hover:bg-orange-500 w-full h-10 flex items-center justify-center"> <a onClick={()=> setOpen("translate-x-full invisible")} href="" className="cursor-pointer">CONTACT</a></li>
+                        <li className="hover:bg-orange-500 w-full h-10 flex items-center justify-center"> <a onClick={()=> setOpen("translate-x-full invisible")} href="#contact" className="cursor-pointer">CONTACT</a></li>
                     </ul>
 
                 </div>

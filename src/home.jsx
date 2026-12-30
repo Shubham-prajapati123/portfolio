@@ -3,7 +3,7 @@ import photo from "./assets/photo.jpeg"
 function Home() {
     return (
 
-        <div id="home" className="flex  flex-col md:flex-row w-full bg-bg text-white py-36 md:py-36 px-10  place-items-center">
+        <div id="home" className="flex  flex-col md:flex-row w-full bg-bg text-white py-36 md:py-36 px-5  place-items-center">
 
             <div className="min-w-0">
                 <h1 className="text-4xl md:text-5xl">Hi, My name is <strong className="text-orange-500">Shubham Prajapati</strong> and I am passionate Web Developer.</h1>
@@ -13,7 +13,7 @@ function Home() {
                 </div>
             </div>
 
-            <div className="flex w-full h-full justify-center items-center px-5 min-w-0 ">
+            <div className="flex w-full h-full justify-center items-center  min-w-0 ">
                 <img src={photo} className="rounded-4xl w-full h-full md:w-4/5 md:h-4/5 object-cover"></img>
             </div>
 
