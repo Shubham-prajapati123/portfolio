@@ -1,6 +1,6 @@
 function Skill(){
     return(
-        <div id="skill" className="bg-bg  w-full  px-5  py-36">
+        <div id="skill" className="bg-bg  w-full  px-5  py-26">
             <p className="text-orange-500 text-2xl font-bold">WHAT I'M LEARNING</p>
             <h1 className="text-white text-4xl mt-3">Skills & technologies</h1>
             <p className="text-white text-2xl mt-3">My current learning toolkit. I'll keep adding technologies as I gain experience.</p>

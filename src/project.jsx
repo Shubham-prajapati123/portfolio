@@ -1,13 +1,13 @@
 function Project() {
     return (
-        <div id="project" className="bg-bg py-36 px-5">
+        <div id="project" className="bg-bg py-26 px-5">
             <h2 className="text-orange-500 text-2xl font-bold">SELECTED WORK</h2>
             <h1 className="text-white text-4xl mt-3">Projects</h1>
             
             <div className="flex flex-col md:grid md:grid-cols-3 text-white gap-5 mt-5">
-                <div className="bg-card h-45 rounded-2xl px-5 py-5 text-orange-500">project1</div>
-                <div className="bg-card h-45 rounded-2xl px-5 py-5 text-orange-500">project1</div>
-                <div className="bg-card h-45 rounded-2xl px-5 py-5 text-orange-500">project1</div>
+                <div className="bg-card h-55 rounded-2xl px-5 py-5 text-orange-500">project1</div>
+                <div className="bg-card h-55 rounded-2xl px-5 py-5 text-orange-500">project1</div>
+                <div className="bg-card h-55 rounded-2xl px-5 py-5 text-orange-500">project1</div>
             </div>
         </div>
     )

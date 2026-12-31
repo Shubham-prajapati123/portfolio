@@ -1,6 +1,6 @@
 function About() {
     return (
-        <div id="about" className="bg-bg w-full py-36 px-5 ">
+        <div id="about" className="bg-bg w-full py-26 px-5 ">
             <p className="text-orange-500 text-2xl font-bold">A LITTLE ABOUT ME</p>
             <h1 className="text-white text-4xl mt-3">Curious mind. Builder's mindset.</h1>
             <p className="text-white mt-3 text-2xl">I'm focused on strengthening my fundamentals and growing into a confident software developer.</p>
